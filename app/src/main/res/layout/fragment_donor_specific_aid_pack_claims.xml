@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".DonorSpecificAidPackClaimsFragment">
+
+    <TextView
+        android:id="@+id/textViewDonorAidPackTitleHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Claims for [Aid Pack Title]"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"
+        android:textAlignment="center" />
+
+    <ProgressBar
+        android:id="@+id/progressBarDonorClaims"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/textViewDonorNoClaims"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No claims for this aid pack yet."
+        android:gravity="center"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewDonorAidPackClaims"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>
